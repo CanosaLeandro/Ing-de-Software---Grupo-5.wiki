@@ -1,4 +1,4 @@
-Ing de Software - Grupo 5 wiki!
+## Ing de Software - Grupo 5 wiki!
 
 Proyecto: Home Switch Home
 
